@@ -7926,7 +7926,7 @@
       "position": "left",
       "variant": "whole_component_cluster_1",
       "file": "33-3D4CD-left-whole-component-cluster-1.svg",
-      "svg_sha256": "b4e332363917e778076ac8383835cf0e97a65f15347c6b835b43357af26ff4df",
+      "svg_sha256": "eab8caf6f1d94d3fc5c909c669ed45be92c0cfadf7fac063f087e0dd8fb33867",
       "bbox_font_units": [
         267.0,
         -26.637619,
@@ -7976,6 +7976,28 @@
             8,
             9,
             10
+          ]
+        },
+        {
+          "codepoint": "U+3D525",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "codepoint": "U+3D549",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
           ]
         },
         {
