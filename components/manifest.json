@@ -38987,7 +38987,7 @@
           ]
         }
       ],
-      "svg_sha256": "cb604bdb76aa413bd93f6a7f80c98464857daa786a28a34830a840255756bf7e"
+      "svg_sha256": "977d66a12a77e7176ad7145f2d93bce81f8e5b77f808ac9fb8c109d93bb68c62"
     },
     {
       "id": "119-3DAB3-right-v4-reviewed-ordinary-right-bird-seven-path",
@@ -39002,6 +39002,18 @@
         689.0
       ],
       "instances": [
+        {
+          "codepoint": "U+3DABC",
+          "path_indices_zero_based": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
         {
           "codepoint": "U+3DAC1",
           "path_indices_zero_based": [
@@ -39027,6 +39039,18 @@
           ]
         },
         {
+          "codepoint": "U+3DAC6",
+          "path_indices_zero_based": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
           "codepoint": "U+3DACE",
           "path_indices_zero_based": [
             3,
@@ -39036,6 +39060,30 @@
             10,
             11,
             12
+          ]
+        },
+        {
+          "codepoint": "U+3DACF",
+          "path_indices_zero_based": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "codepoint": "U+3DAD4",
+          "path_indices_zero_based": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
           ]
         },
         {
@@ -39051,6 +39099,18 @@
           ]
         },
         {
+          "codepoint": "U+3DAE1",
+          "path_indices_zero_based": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
           "codepoint": "U+3DAE2",
           "path_indices_zero_based": [
             7,
@@ -39060,6 +39120,18 @@
             11,
             12,
             13
+          ]
+        },
+        {
+          "codepoint": "U+3DAE3",
+          "path_indices_zero_based": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
           ]
         },
         {
@@ -39099,6 +39171,18 @@
           ]
         },
         {
+          "codepoint": "U+3DAFD",
+          "path_indices_zero_based": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
           "codepoint": "U+3DB10",
           "path_indices_zero_based": [
             1,
@@ -39111,7 +39195,7 @@
           ]
         }
       ],
-      "svg_sha256": "888144faf6f4085ffef7e07ea6027d0cabc20665fa3cce06f7d4889fc9222db2"
+      "svg_sha256": "0d874301de87929cea16a8826bb8857ab75d49beb9954928f07a22061a11c953"
     },
     {
       "id": "281-3E600-bottom-v4-reviewed-ordinary-bottom-cloth",
