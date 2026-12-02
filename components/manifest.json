@@ -5068,6 +5068,17 @@
           ]
         },
         {
+          "codepoint": "U+3E468",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
           "codepoint": "U+3E478",
           "path_indices_zero_based": [
             2,
@@ -36477,8 +36488,8 @@
         {
           "codepoint": "U+3E4BD",
           "path_indices_zero_based": [
-            10,
-            3
+            0,
+            1
           ]
         },
         {
