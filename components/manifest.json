@@ -7955,95 +7955,7 @@
           ]
         },
         {
-          "codepoint": "U+3D4EE",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D506",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D50D",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D51D",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
           "codepoint": "U+3D525",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D52F",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D530",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D53C",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D53E",
           "path_indices_zero_based": [
             0,
             1,
@@ -8073,39 +7985,6 @@
             4,
             5,
             6
-          ]
-        },
-        {
-          "codepoint": "U+3D560",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D563",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D56B",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
           ]
         }
       ]
