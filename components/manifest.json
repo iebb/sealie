@@ -7902,14 +7902,25 @@
       "position": "left",
       "variant": "whole_component_cluster_1",
       "file": "33-3D4CD-left-whole-component-cluster-1.svg",
-      "svg_sha256": "eab8caf6f1d94d3fc5c909c669ed45be92c0cfadf7fac063f087e0dd8fb33867",
+      "svg_sha256": "2283e55972d0c56746902e118e411ef5e900a0dfdaf1c3aa8b82903e644ef87f",
       "bbox_font_units": [
         267.0,
-        -26.637619,
-        441.795107,
-        682.582737
+        -49.0,
+        441.0,
+        689.0
       ],
       "instances": [
+        {
+          "codepoint": "U+3D4D1",
+          "path_indices_zero_based": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
         {
           "codepoint": "U+3D4D2",
           "path_indices_zero_based": [
@@ -7919,6 +7930,17 @@
             8,
             9,
             10
+          ]
+        },
+        {
+          "codepoint": "U+3D4D4",
+          "path_indices_zero_based": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
@@ -7944,6 +7966,39 @@
           ]
         },
         {
+          "codepoint": "U+3D4E3",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D4E5",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            14,
+            15
+          ]
+        },
+        {
+          "codepoint": "U+3D4E7",
+          "path_indices_zero_based": [
+            0,
+            3,
+            4,
+            5,
+            9,
+            10
+          ]
+        },
+        {
           "codepoint": "U+3D4E8",
           "path_indices_zero_based": [
             0,
@@ -7952,6 +8007,259 @@
             8,
             9,
             10
+          ]
+        },
+        {
+          "codepoint": "U+3D4EB",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D4EE",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D4F0",
+          "path_indices_zero_based": [
+            0,
+            1,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "codepoint": "U+3D4F2",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            8,
+            9,
+            12
+          ]
+        },
+        {
+          "codepoint": "U+3D4F3",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "codepoint": "U+3D4F6",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D4F7",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            7,
+            8
+          ]
+        },
+        {
+          "codepoint": "U+3D4F8",
+          "path_indices_zero_based": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "codepoint": "U+3D4FA",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            7,
+            8
+          ]
+        },
+        {
+          "codepoint": "U+3D4FD",
+          "path_indices_zero_based": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "codepoint": "U+3D4FE",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D4FF",
+          "path_indices_zero_based": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "codepoint": "U+3D500",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D502",
+          "path_indices_zero_based": [
+            0,
+            5,
+            6,
+            7,
+            8,
+            12
+          ]
+        },
+        {
+          "codepoint": "U+3D503",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D506",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D50A",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D50B",
+          "path_indices_zero_based": [
+            0,
+            1,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "codepoint": "U+3D50D",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D510",
+          "path_indices_zero_based": [
+            0,
+            1,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "codepoint": "U+3D51D",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D51F",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D524",
+          "path_indices_zero_based": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
@@ -7966,7 +8274,194 @@
           ]
         },
         {
+          "codepoint": "U+3D528",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D52B",
+          "path_indices_zero_based": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "codepoint": "U+3D52F",
+          "path_indices_zero_based": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "codepoint": "U+3D530",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "codepoint": "U+3D532",
+          "path_indices_zero_based": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "codepoint": "U+3D535",
+          "path_indices_zero_based": [
+            0,
+            1,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "codepoint": "U+3D537",
+          "path_indices_zero_based": [
+            0,
+            1,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "codepoint": "U+3D53A",
+          "path_indices_zero_based": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "codepoint": "U+3D53B",
+          "path_indices_zero_based": [
+            0,
+            1,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "codepoint": "U+3D53C",
+          "path_indices_zero_based": [
+            0,
+            1,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "codepoint": "U+3D53D",
+          "path_indices_zero_based": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "codepoint": "U+3D53E",
+          "path_indices_zero_based": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "codepoint": "U+3D53F",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "codepoint": "U+3D541",
+          "path_indices_zero_based": [
+            0,
+            1,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "codepoint": "U+3D543",
+          "path_indices_zero_based": [
+            0,
+            1,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "codepoint": "U+3D546",
+          "path_indices_zero_based": [
+            0,
+            1,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
           "codepoint": "U+3D549",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "codepoint": "U+3D54E",
           "path_indices_zero_based": [
             0,
             1,
@@ -7985,6 +8480,280 @@
             4,
             5,
             6
+          ]
+        },
+        {
+          "codepoint": "U+3D552",
+          "path_indices_zero_based": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            11
+          ]
+        },
+        {
+          "codepoint": "U+3D554",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D559",
+          "path_indices_zero_based": [
+            0,
+            1,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "codepoint": "U+3D560",
+          "path_indices_zero_based": [
+            0,
+            1,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "codepoint": "U+3D563",
+          "path_indices_zero_based": [
+            0,
+            1,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "codepoint": "U+3D565",
+          "path_indices_zero_based": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "codepoint": "U+3D567",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D56A",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "codepoint": "U+3D56B",
+          "path_indices_zero_based": [
+            0,
+            1,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "codepoint": "U+3D56C",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "codepoint": "U+3D56F",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D570",
+          "path_indices_zero_based": [
+            0,
+            1,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33-3D4CD-left-whole-component-cluster-3",
+      "family": "33.3D4CD",
+      "position": "left",
+      "variant": "whole_component_cluster_3",
+      "file": "33-3D4CD-left-whole-component-cluster-3.svg",
+      "svg_sha256": "4cbb6c7b15b49e44628e479c8d2af4369bb8fe1d27a26102946cdfe1e8b472ea",
+      "bbox_font_units": [
+        267.0,
+        -49.0,
+        417.0,
+        689.0
+      ],
+      "instances": [
+        {
+          "codepoint": "U+3D4CE",
+          "path_indices_zero_based": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "codepoint": "U+3D4D3",
+          "path_indices_zero_based": [
+            0,
+            1,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "codepoint": "U+3D4EA",
+          "path_indices_zero_based": [
+            0,
+            6,
+            7,
+            8,
+            9,
+            11
+          ]
+        },
+        {
+          "codepoint": "U+3D4FB",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "codepoint": "U+3D515",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "codepoint": "U+3D51E",
+          "path_indices_zero_based": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "codepoint": "U+3D522",
+          "path_indices_zero_based": [
+            0,
+            1,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "codepoint": "U+3D52A",
+          "path_indices_zero_based": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "codepoint": "U+3D548",
+          "path_indices_zero_based": [
+            0,
+            1,
+            2,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33-3D4CD-left-whole-component-cluster-4",
+      "family": "33.3D4CD",
+      "position": "left",
+      "variant": "whole_component_cluster_4",
+      "file": "33-3D4CD-left-whole-component-cluster-4.svg",
+      "svg_sha256": "4ba3c75d04f4b011f5b29a66c74f844fb22c97c98bfdf8eea6660a25c9350eab",
+      "bbox_font_units": [
+        267.0,
+        -49.0,
+        397.0,
+        689.0
+      ],
+      "instances": [
+        {
+          "codepoint": "U+3D521",
+          "path_indices_zero_based": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
           ]
         }
       ]
