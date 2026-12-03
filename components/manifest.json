@@ -7911,28 +7911,6 @@
       ],
       "instances": [
         {
-          "codepoint": "U+3D4CE",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4D1",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
           "codepoint": "U+3D4D2",
           "path_indices_zero_based": [
             0,
@@ -7941,28 +7919,6 @@
             8,
             9,
             10
-          ]
-        },
-        {
-          "codepoint": "U+3D4D3",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4D4",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
           ]
         },
         {
@@ -7988,39 +7944,6 @@
           ]
         },
         {
-          "codepoint": "U+3D4E3",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4E5",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4E7",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
           "codepoint": "U+3D4E8",
           "path_indices_zero_based": [
             0,
@@ -8032,194 +7955,7 @@
           ]
         },
         {
-          "codepoint": "U+3D4E9",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4EA",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4EB",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
           "codepoint": "U+3D4EE",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4F0",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4F2",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4F3",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4F6",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4F7",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4F8",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4FA",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4FB",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4FD",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4FE",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D4FF",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D500",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D502",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D503",
           "path_indices_zero_based": [
             0,
             1,
@@ -8241,51 +7977,7 @@
           ]
         },
         {
-          "codepoint": "U+3D50A",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D50B",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
           "codepoint": "U+3D50D",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D510",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D515",
           "path_indices_zero_based": [
             0,
             1,
@@ -8307,95 +7999,7 @@
           ]
         },
         {
-          "codepoint": "U+3D51E",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D51F",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D521",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D522",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D524",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
           "codepoint": "U+3D525",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D528",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D52A",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D52B",
           "path_indices_zero_based": [
             0,
             1,
@@ -8428,73 +8032,7 @@
           ]
         },
         {
-          "codepoint": "U+3D532",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D535",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D537",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D53A",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D53B",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
           "codepoint": "U+3D53C",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D53D",
           "path_indices_zero_based": [
             0,
             1,
@@ -8516,73 +8054,7 @@
           ]
         },
         {
-          "codepoint": "U+3D53F",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D541",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D543",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D546",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D548",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
           "codepoint": "U+3D549",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D54E",
           "path_indices_zero_based": [
             0,
             1,
@@ -8601,50 +8073,6 @@
             4,
             5,
             6
-          ]
-        },
-        {
-          "codepoint": "U+3D552",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D554",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D559",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D55A",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
           ]
         },
         {
@@ -8670,73 +8098,7 @@
           ]
         },
         {
-          "codepoint": "U+3D565",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D567",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D56A",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
           "codepoint": "U+3D56B",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D56C",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D56F",
-          "path_indices_zero_based": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "codepoint": "U+3D570",
           "path_indices_zero_based": [
             0,
             1,
