@@ -1,6 +1,6 @@
 # Report scope
 
-Current **v1.3.1** evidence:
+Current **v1.4.0** evidence:
 
 | Report | Scope |
 | --- | --- |
