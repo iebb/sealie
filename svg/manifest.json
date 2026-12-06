@@ -51207,7 +51207,7 @@
     },
     {
       "codepoint": "U+3F155",
-      "svg_sha256": "61dfd9abe96e1578ad9fcbd0da8769e50e0649c8d4e70dd997eabde6fec91703",
+      "svg_sha256": "9c0da345466790414647dee29174ed95af82d3d081aeb654e75adce3b1cc8cab",
       "authoring_source_sha256": "a8c85611bf3e0dc690c643b1db6230addd0e3fbcfe44fb1b170257ed00d00d92",
       "authoring_geometry_sha256": "ce65a41e9c64bd233d41dc76491f79a2d2db70bf30d060c2f0bd601a228a8f33"
     },
@@ -68017,7 +68017,7 @@
     ],
     "minimum_centerline_clearance": 30.5,
     "review": "Geometric cleanup with all-five-pen source-contact guards, closed-ring counter checks and selected compiled-font review. Optical frame design is inherited from v1.1.",
-    "component_reflow_scope": "The 0.8\u20131.25 limits describe radical-match proposals before the separately documented optical size rebase.",
+    "component_reflow_scope": "The 0.8–1.25 limits describe radical-match proposals before the separately documented optical size rebase.",
     "component_manifest_sha256": "74438a89e6726bdb74f4e2f301a3bfe38681840091a71b02ee9962bc17bef4ca",
     "initial_compound_x_scale_bounds": [
       0.9,
@@ -68067,12 +68067,12 @@
     "existing_template_extensions": 309,
     "new_family_glyphs": 318,
     "new_families": [
-      "\u4eba",
-      "\u866b",
-      "\u77f3",
-      "\u5200",
-      "\u65e5",
-      "\u53e3"
+      "人",
+      "虫",
+      "石",
+      "刀",
+      "日",
+      "口"
     ],
     "changed_source_glyphs_this_revision": 762,
     "scope": "Historical radical-joins-011328 expansion."
@@ -68132,8 +68132,8 @@
       "single_stroke": "natural thin extent"
     },
     "compact_wholeform_height_profiles": {
-      "\u58ec": 650,
-      "\u4e92": 650
+      "壬": 650,
+      "互": 650
     },
     "compact_codepoint_height_profiles": {},
     "source_manifest_sha256": "26d1316f295f4e265a82597fd7b8317fd24a65908d43291f16e602619be8fe0d",
