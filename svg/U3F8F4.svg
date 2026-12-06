@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" data-codepoint="U+3F8F4" data-advance="1024" data-schema="seal-centerline-1">
   <g transform="matrix(1 0 0 -1 0 832)" fill="none" stroke="#000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
-    <path id="stroke-1" d="M 375.124814 -40.781247 L 375.124814 447.670085" />
-    <path id="stroke-2" d="M 648.249339 -42.710961 L 648.249339 689.0" />
-    <path id="stroke-3" d="M 267.0 194.757165 L 465.7496 194.757165" />
-    <path id="stroke-4" d="M 270.749733 -43.854831 L 463.250033 -43.854831" />
-    <path id="stroke-5" d="M 275.749632 447.670085 L 465.7496 447.670085" />
-    <path id="stroke-6" d="M 545.749507 -49.0 L 754.499669 -49.0" />
-    <path id="stroke-7" d="M 558.249635 246.884229 L 750.749936 246.884229" />
-    <path id="stroke-8" d="M 559.499801 478.560853 L 757.0 478.560853" />
+    <path id="stroke-1" d="M 321.977944 589.185365 L 321.977944 101.644141" />
+    <path id="stroke-2" d="M 243.599998 101.644141 L 400.355117 101.644141" />
+    <path id="stroke-3" d="M 253.713805 589.185365 L 387.714211 589.185365" />
+    <path id="stroke-4" d="M 256.241677 348.621707 L 392.770728 348.621707" />
+    <path id="stroke-5" d="M 640.400024 -49 L 640.400024 689" />
+    <path id="stroke-6" d="M 500.399994 -49 L 780.400024 -49" />
+    <path id="stroke-7" d="M 512.400024 145 L 768.400024 145" />
+    <path id="stroke-8" d="M 512.400024 340 L 768.400024 340" />
+    <path id="stroke-9" d="M 512.400024 535 L 768.400024 535" />
   </g>
 </svg>
