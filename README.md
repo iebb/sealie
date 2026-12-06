@@ -10,7 +10,7 @@ Sealie brings the flowing structures of Small Seal script into a clean, monoline
 
 The family covers **11,328 Small Seal characters** and includes a **300–700 variable font** alongside five static weights. All characters have a fixed advance, making the font suitable for horizontal text, vertical arrangements and square compositions.
 
-**[Try the variable font](https://iebb.github.io/sealie/)** · **[Download fonts](https://github.com/iebb/sealie/releases/latest)** · [Installation guide](fonts/README.md)
+**[Try the variable font](https://iebb.github.io/sealie/)** · **[Download v1.4.0](https://github.com/iebb/sealie/releases/latest)** · [Installation guide](fonts/README.md)
 
 ## The family
 
@@ -53,13 +53,17 @@ For websites, use [fonts/variable.css](fonts/variable.css). It loads small chara
 
 Keep the `fonts/variable/` directory beside the stylesheet when hosting these files.
 
+## Latest release (v1.4.0)
+
+[Sealie 1.4.0](https://github.com/iebb/sealie/releases/tag/v1.4.0) (installed font version `1.400`) refines 298 Small Seal glyphs and shared radical templates across 59 pull requests against the Unicode 18.0 code chart and CODH prints, improving stroke connectivity, proportions and Bold clearance (glyphs with a gap that closes by Bold: 3,406 → 3,361). All 11,328 glyphs, static and variable TTFs, webfonts, coverage data and hashes are rebuilt.
+
 ## Sources and making
 
 Sealie is developed by **ieb**, with **OpenAI Codex (GPT-6)** and parallel agents assisting with drawing, vector work, tooling and review. OpenAI image generation produced the initial drawings; reviewed centerlines and reusable radical components form the editable font source. See [how the font is made](docs/MAKING.md) for the models, reference process and artwork credits.
 
 The [glyph SVGs](svg/) and [shared components](components/) are maintained sources. Building the published font requires no AI service or model key. See the [SVG build guide](docs/BUILD-FROM-SVG.md) and the [GitHub Actions build workflow](https://github.com/iebb/sealie/actions/workflows/build-font.yml).
 
-Sealie is an experimental font under active refinement. Design methods, review scope and source measurements are documented in [the design notes](docs/NORMALIZATION.md) and [reports](reports/README.md).
+Sealie is an experimental font under active refinement. Frame and clearance rules, design methods, review scope and source measurements are documented in [the composition rules](docs/COMPOSITION.md), [design notes](docs/NORMALIZATION.md) and [reports](reports/README.md).
 
 ## Contribute
 
