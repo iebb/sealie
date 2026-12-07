@@ -1781,10 +1781,10 @@
         {
           "codepoint": "U+3DD42",
           "path_indices_zero_based": [
-            9,
-            10,
-            12,
-            13
+            0,
+            1,
+            2,
+            3
           ]
         },
         {
@@ -33238,15 +33238,6 @@
           ]
         },
         {
-          "codepoint": "U+3D2AE",
-          "path_indices_zero_based": [
-            6,
-            10,
-            11,
-            12
-          ]
-        },
-        {
           "codepoint": "U+3D2B0",
           "path_indices_zero_based": [
             10,
@@ -37621,7 +37612,7 @@
           "codepoint": "U+3E2F6",
           "path_indices_zero_based": [
             0,
-            9
+            4
           ]
         },
         {
