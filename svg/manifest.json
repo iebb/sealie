@@ -12333,7 +12333,7 @@
     },
     {
       "codepoint": "U+3D806",
-      "svg_sha256": "98b7620c07231a9bf5aa857263b813919135d38e4ece362d7e7c062c39d34dce",
+      "svg_sha256": "e184a12f444c8421029e91a2e0bac76c915ce9f19cbee201ed8d91897adfb166",
       "authoring_source_sha256": "e9938e07e66a932df6438066e3534d56f1fcee7c9799f5173ec6748c539f22e0",
       "authoring_geometry_sha256": "46afe65148b97650651447fde8791c6a3956e2364b63546e47235e4600b888fe"
     },
@@ -14919,7 +14919,7 @@
     },
     {
       "codepoint": "U+3D9B5",
-      "svg_sha256": "7f2519fb6a4bd31b1a0cd0a46f2f70e40623129e5101c43465b2213badd2136f",
+      "svg_sha256": "f9a4ab7a417437b91335b33e89992f4c5c525ff1b3c65970ec9654995537d5f4",
       "authoring_source_sha256": "b401d94315f016ae793e4d64437f1421fc2064e8b2b9e499d517624669205993",
       "authoring_geometry_sha256": "eaac77a7d195a131f568683d506f6bc506bb2932e708e6dfe5f319264016e220"
     },
@@ -25977,19 +25977,19 @@
     },
     {
       "codepoint": "U+3E0E8",
-      "svg_sha256": "c099f857b6289a4569001c34f8b632fb77cd292b9de33c15cd685cb8d1ec6902",
+      "svg_sha256": "126fc20eb4c133e476c0936469c1fb89b911275176764eafdafccdda5b676ba3",
       "authoring_source_sha256": "1cf6b573f36098dab7358566e7afde05d760faabb6efc03f57edd5297ad01621",
       "authoring_geometry_sha256": "95c0a60d054f2955f186fadef59c4d0c8df571df868b876f93b42c0c1f4bbba1"
     },
     {
       "codepoint": "U+3E0E9",
-      "svg_sha256": "f09e2238da4f71819124fac625ea2f58a37255a89653da8dbf43acd37a1b8d43",
+      "svg_sha256": "5e8539c11b57d8ecfa8dea6c124508168929b04705277218281b9ca0f3359975",
       "authoring_source_sha256": "80e0fb51727e7adc747cc5c13c3a226513239902ff88701271f850f042b6a7ab",
       "authoring_geometry_sha256": "c546bf68a46f668146c2b748492892880e3e25c02ebb909aa8fe3ade3bbfbb06"
     },
     {
       "codepoint": "U+3E0EA",
-      "svg_sha256": "2d5cd8c8b012e8a702de672798984810d43c990ab82f00491e029b3dab175d7d",
+      "svg_sha256": "b0a6a3587a37fd1f796d2e80de24626ef6faf1caada2e3019d2e544f2c35783b",
       "authoring_source_sha256": "e4d22b4836387b4535ee3e8ec15af5009c92292b955e892880cdb8a1e38e81e5",
       "authoring_geometry_sha256": "7784299b0ae4e9fb749a87288ec7e2ea9d0304f7cd1eb5e9299f838ed16f9d3b"
     },
