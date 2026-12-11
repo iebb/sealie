@@ -1520,10 +1520,10 @@
         {
           "codepoint": "U+3DD1C",
           "path_indices_zero_based": [
-            5,
-            8,
-            11,
-            12
+            4,
+            7,
+            10,
+            11
           ]
         },
         {
@@ -1664,10 +1664,10 @@
         {
           "codepoint": "U+3DD30",
           "path_indices_zero_based": [
-            9,
-            11,
-            13,
-            14
+            8,
+            10,
+            12,
+            13
           ]
         },
         {
@@ -8818,7 +8818,7 @@
       "position": "left",
       "variant": "whole_component_cluster_1",
       "file": "377-3EC60-left-whole-component-cluster-1.svg",
-      "svg_sha256": "081eb5ef06734f5696e35bc25efbd5f7bf41c32a018e4b1c00dca0876bceda45",
+      "svg_sha256": "c0b7e5d48f1a75ccd230e4446fe93a1abb2a65e5d7606a76979ba7fa45bdf1ad",
       "bbox_font_units": [
         212.485291,
         -49.0,
@@ -11957,8 +11957,8 @@
           "path_indices_zero_based": [
             0,
             1,
-            7,
-            9
+            6,
+            8
           ]
         },
         {
@@ -14652,9 +14652,9 @@
         {
           "codepoint": "U+3F3EA",
           "path_indices_zero_based": [
+            3,
             4,
-            5,
-            6
+            5
           ]
         },
         {
@@ -16077,8 +16077,8 @@
           "codepoint": "U+3F8A7",
           "path_indices_zero_based": [
             0,
-            6,
-            7
+            5,
+            6
           ]
         },
         {
@@ -26323,11 +26323,11 @@
         {
           "codepoint": "U+3F15E",
           "path_indices_zero_based": [
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         {
