@@ -2024,10 +2024,10 @@
         {
           "codepoint": "U+3DD70",
           "path_indices_zero_based": [
-            7,
-            10,
-            12,
-            15
+            6,
+            9,
+            11,
+            13
           ]
         },
         {
@@ -7535,14 +7535,14 @@
         {
           "codepoint": "U+3E96D",
           "path_indices_zero_based": [
+            5,
             6,
             7,
             8,
             9,
             10,
-            11,
-            15,
-            16
+            14,
+            15
           ]
         },
         {
@@ -7652,14 +7652,14 @@
         {
           "codepoint": "U+3E99A",
           "path_indices_zero_based": [
+            5,
             6,
             7,
             8,
             9,
             10,
             11,
-            12,
-            18
+            17
           ]
         },
         {
@@ -13620,9 +13620,9 @@
         {
           "codepoint": "U+3F338",
           "path_indices_zero_based": [
-            8,
-            9,
-            10
+            5,
+            6,
+            7
           ]
         },
         {
@@ -14676,9 +14676,9 @@
         {
           "codepoint": "U+3F3ED",
           "path_indices_zero_based": [
+            4,
             5,
-            6,
-            7
+            6
           ]
         },
         {
@@ -16526,10 +16526,10 @@
         {
           "codepoint": "U+3F95E",
           "path_indices_zero_based": [
-            7,
+            6,
+            11,
             12,
-            13,
-            14
+            13
           ]
         },
         {
@@ -20142,8 +20142,8 @@
             0,
             1,
             2,
-            9,
-            14
+            8,
+            13
           ]
         },
         {
@@ -31233,10 +31233,10 @@
         {
           "codepoint": "U+3D143",
           "path_indices_zero_based": [
-            7,
-            10,
-            12,
-            6
+            6,
+            9,
+            11,
+            5
           ]
         },
         {
@@ -32511,10 +32511,10 @@
         {
           "codepoint": "U+3D216",
           "path_indices_zero_based": [
-            8,
-            15,
-            12,
-            14
+            7,
+            14,
+            11,
+            13
           ]
         },
         {
